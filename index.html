@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sravan Samudrala</title>
+<meta name="description" content="Sravan Samudrala — first-year CS at Newton School of Technology. I build software with AI and turn ideas into products, fast." />
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --card: #111118;
+    --line: #23232e;
+    --text: #e8e8f0;
+    --muted: #8b8b9e;
+    --accent: #8b7bff;
+    --accent-2: #4fd1c5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(700px 400px at 15% -10%, rgba(139,123,255,0.18), transparent 70%),
+      radial-gradient(600px 400px at 90% 0%, rgba(79,209,197,0.10), transparent 70%);
+    background-repeat: no-repeat;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 72px 24px 96px; }
+  .eyebrow {
+    font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--accent-2); margin-bottom: 18px; font-weight: 600;
+  }
+  h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 700; }
+  h1 span { color: var(--muted); display: block; font-size: 0.5em; letter-spacing: -0.01em; font-weight: 500; margin-top: 14px; }
+  .lede { color: var(--muted); font-size: 17px; margin-top: 22px; max-width: 58ch; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .links a {
+    color: var(--text); text-decoration: none; font-size: 14px; font-weight: 500;
+    border: 1px solid var(--line); background: rgba(255,255,255,0.02);
+    padding: 9px 15px; border-radius: 999px; transition: border-color .18s, background .18s, transform .18s;
+  }
+  .links a:hover { border-color: var(--accent); background: rgba(139,123,255,0.10); transform: translateY(-1px); }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: #0a0a0f; font-weight: 600; }
+  .links a.primary:hover { background: #a094ff; }
+  section { margin-top: 68px; }
+  h2 {
+    font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+    font-weight: 600; margin-bottom: 22px;
+  }
+  .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    border: 1px solid var(--line); background: var(--card); border-radius: 14px;
+    padding: 20px; transition: border-color .18s, transform .18s, background .18s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); background: #15151f; }
+  .card h3 { font-size: 17px; font-weight: 650; letter-spacing: -0.01em; display: flex; align-items: baseline; gap: 8px; }
+  .card h3 em { font-style: normal; font-size: 11px; color: var(--accent-2); border: 1px solid rgba(79,209,197,0.35); border-radius: 999px; padding: 1px 8px; font-weight: 600; }
+  .card p { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  .stack { display: flex; flex-wrap: wrap; gap: 8px; }
+  .stack span {
+    font-size: 13px; color: var(--text); border: 1px solid var(--line);
+    background: rgba(255,255,255,0.02); padding: 6px 12px; border-radius: 8px;
+  }
+  ul.plain { list-style: none; }
+  ul.plain li { color: var(--muted); font-size: 15px; padding: 7px 0 7px 18px; position: relative; }
+  ul.plain li::before {
+    content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px;
+    border-radius: 50%; background: var(--accent);
+  }
+  ul.plain li b { color: var(--text); font-weight: 600; }
+  footer {
+    margin-top: 78px; padding-top: 24px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <p class="eyebrow">Bengaluru, India</p>
+  <h1>Sravan Samudrala<span>I build software with AI and turn ideas into products, fast.</span></h1>
+  <p class="lede">
+    First-year CS at <strong>Newton School of Technology</strong>, building a startup in stealth.
+    Most of my time goes into agent workflows, small tools that solve a real annoyance, and shipping before it feels ready.
+  </p>
+
+  <nav class="links">
+    <a class="primary" href="https://bugfinder.manus.space" target="_blank" rel="noopener">See BugFinder live</a>
+    <a href="https://github.com/sravan793" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://x.com/sdvngupta9" target="_blank" rel="noopener">X</a>
+  </nav>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <a class="card" href="https://bugfinder.manus.space" target="_blank" rel="noopener">
+        <h3>BugFinder <em>live</em></h3>
+        <p>Turn "it's broken" into a developer-ready GitHub issue in 60 seconds. Built with Manus AI.</p>
+      </a>
+      <a class="card" href="https://github.com/sravan793/digital-detective-8027" target="_blank" rel="noopener">
+        <h3>Digital Detective</h3>
+        <p>An 8-mission Git and Linux investigation, built while learning the terminal properly.</p>
+      </a>
+      <a class="card" href="https://github.com/sravan793" target="_blank" rel="noopener">
+        <h3>Agent workflows</h3>
+        <p>Experiments with Claude Code and Codex for building and debugging real projects.</p>
+      </a>
+      <a class="card" href="https://github.com/sravan793/portfolio" target="_blank" rel="noopener">
+        <h3>This site</h3>
+        <p>One page, hand-written HTML and CSS. No frameworks, no build step.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Now</h2>
+    <ul class="plain">
+      <li><b>Building</b> an AI-first product in stealth</li>
+      <li><b>Learning</b> agent workflows with Claude Code and Codex</li>
+      <li><b>Next up</b> HackerRank Orchestrate, Dec 2026 &middot; Devfolio Goa Buildathon, Jan 2027</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Stack</h2>
+    <div class="stack">
+      <span>Python</span><span>JavaScript</span><span>HTML/CSS</span>
+      <span>Git</span><span>Docker</span><span>Linux</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>Sravan Gupta Samudrala</span>
+    <span><a href="https://github.com/sravan793">github.com/sravan793</a></span>
+  </footer>
+
+</main>
+</body>
+</html>
