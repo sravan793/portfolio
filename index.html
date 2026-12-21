@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Sravan Gupta Samudrala</title>
-<meta name="description" content="Sravan Gupta Samudrala, first-year B.Tech student at Newton School of Technology. I fold ideas into things people can use." />
+<meta name="description" content="Sravan Gupta Samudrala, first-year B.Tech student at Newton School of Technology. I explore tech, and I fold ideas into things people can use." />
 <meta property="og:title" content="Sravan Gupta Samudrala" />
 <meta property="og:description" content="First-year B.Tech student at Newton School of Technology, Bengaluru. Exploring tech." />
 <meta property="og:type" content="website" />
@@ -13,37 +13,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --paper:#f2efe8;
-    --paper2:#e9e5db;
-    --ink:#141414;
-    --soft:#5f5b54;
-    --faint:#9a958b;
-    --line:rgba(20,20,20,.16);
+    --paper:#f4f2ec;
+    --paper2:#e9e6de;
+    --ink:#111110;
+    --soft:#5c5952;
+    --faint:#98948a;
+    --line:rgba(17,17,16,.16);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Inter',system-ui,sans-serif;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  body::after{
-    content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.4;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
-    mix-blend-mode:multiply;
-  }
-  ::selection{background:#141414;color:#f2efe8}
+  body{background:var(--paper);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+  ::selection{background:#111110;color:#f4f2ec}
   a{color:inherit}
   .wrap{max-width:1020px;margin:0 auto;padding:0 clamp(22px,6vw,60px);position:relative;z-index:2}
 
-  #intro{position:fixed;inset:0;z-index:100;background:var(--paper);display:flex;align-items:center;justify-content:center;text-align:center;padding:26px;transition:opacity .8s ease,visibility .8s}
-  #intro.hide{opacity:0;visibility:hidden}
-  .fold-line{font-family:'Instrument Serif',serif;font-size:clamp(1.5rem,4vw,2.6rem);line-height:1.2;opacity:0;transform:translateY(5px);transition:opacity .5s,transform .5s;position:absolute;max-width:14em}
-  .fold-line.on{opacity:1;transform:none}
-  .fold-count{position:absolute;bottom:38px;font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--faint);letter-spacing:.18em;text-transform:uppercase}
-  .fold-skip{position:absolute;top:26px;right:28px;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;background:none;border:none;color:var(--faint);cursor:pointer}
+  .cdot,.cring{position:fixed;top:0;left:0;pointer-events:none;z-index:120;border-radius:50%;display:none}
+  .cdot{width:8px;height:8px;background:var(--ink);margin:-4px 0 0 -4px}
+  .cring{width:34px;height:34px;border:1px solid var(--ink);margin:-17px 0 0 -17px;opacity:.55;transition:width .2s,height .2s,margin .2s,opacity .2s}
+  .cring.big{width:58px;height:58px;margin:-29px 0 0 -29px;opacity:.9}
+  @media (pointer:fine){
+    body,a,button{cursor:none}
+    .cdot,.cring{display:block}
+  }
 
   header.top{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
   .brand{font-weight:500}
@@ -54,22 +46,22 @@
   nav a.resume{border-bottom:1px solid var(--ink);color:var(--ink);padding-bottom:1px}
   @media(max-width:600px){nav a:nth-child(n+4){display:none}}
 
-  .hero{position:relative;padding:clamp(64px,10vw,120px) 0 clamp(64px,8vw,100px)}
+  .hero{position:relative;padding:clamp(64px,10vw,120px) 0 clamp(64px,8vw,100px);min-height:min(88vh,760px);display:flex;align-items:center}
   .hero .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:22px}
   .hero h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.8rem,8.6vw,6.8rem);line-height:.98;letter-spacing:-.01em}
   .hero h1 em{font-style:italic}
   .hero .tag{font-family:'Instrument Serif',serif;font-size:clamp(1.2rem,2.3vw,1.8rem);line-height:1.4;color:var(--soft);max-width:23em;margin-top:26px}
-  .hero .cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--ink);color:var(--paper);padding:12px 22px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;pointer-events:auto;transition:opacity .2s}
-  .hero .cta:hover{opacity:.8}
+  .hero .cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--ink);color:var(--paper);padding:12px 22px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;pointer-events:auto;transition:transform .2s}
+  .hero .cta:hover{transform:translateY(-2px)}
   .hint{margin-top:30px;display:flex;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
   .hint i{font-style:normal;display:inline-block;width:30px;height:1px;background:var(--faint)}
-  .sky{position:absolute;inset:0;width:100%;height:100%;z-index:1;touch-action:pan-y;cursor:crosshair}
+  .sky{position:absolute;inset:0;width:100%;height:100%;z-index:1;touch-action:pan-y}
   .hero .inner{position:relative;z-index:2;pointer-events:none}
   .hero .inner a,.hero .inner button{pointer-events:auto}
-  #plane{position:absolute;left:0;top:0;width:44px;height:44px;z-index:3;pointer-events:none;will-change:transform;transform:translate(72%,18%) rotate(-6deg)}
+  #plane{position:absolute;left:0;top:0;width:44px;height:44px;z-index:3;pointer-events:none;will-change:transform;transform:translate(72%,18%) rotate(-6deg);transition:opacity .3s}
   @media(max-width:820px){
     #plane{display:none}
-    .hero{padding-bottom:40px}
+    .hero{padding-bottom:40px;min-height:auto}
   }
 
   .ruleline{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0;background:var(--paper2)}
@@ -83,15 +75,16 @@
   .sec-head .right{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
   @media(max-width:640px){.sec-head .right{display:none}}
 
-  .work a.item{display:grid;grid-template-columns:44px 1fr auto;gap:16px;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline;transition:padding .25s}
+  .work a.item{display:grid;grid-template-columns:44px 1fr auto;gap:16px;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline;transition:padding .3s cubic-bezier(.2,.7,.2,1)}
   .work a.item:first-child{border-top:1px solid var(--line)}
-  .work a.item:hover{padding-left:10px}
-  .work .no{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--faint)}
+  .work a.item:hover{padding-left:14px}
+  .work .no{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--faint);transition:color .2s}
+  .work a.item:hover .no{color:var(--ink)}
   .work h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.15}
   .work h3 small{display:block;font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
   .work p{color:var(--soft);line-height:1.6;font-size:.94rem;margin-top:7px;max-width:36em}
-  .work .go{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--soft);letter-spacing:.05em}
-  .work a.item:hover .go{color:var(--ink)}
+  .work .go{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--soft);letter-spacing:.05em;transition:transform .25s,color .2s;display:inline-block}
+  .work a.item:hover .go{color:var(--ink);transform:translate(3px,-3px)}
   @media(max-width:600px){.work a.item{grid-template-columns:26px 1fr}.work .go{display:none}}
 
   .about{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,5vw,60px)}
@@ -108,7 +101,6 @@
   .facts b{font-weight:500;text-align:right}
   .stamp{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:10px 16px;border:1px solid var(--ink);font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase}
 
-  .road{counter-reset:stop}
   .stop{display:grid;grid-template-columns:84px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
   .stop .k{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--faint);letter-spacing:.1em;padding-top:5px}
   .stop h4{font-family:'Instrument Serif',serif;font-weight:400;font-size:1.32rem;margin-bottom:4px}
@@ -146,14 +138,8 @@
 </head>
 <body>
 
-<div id="intro" aria-hidden="true">
-  <button class="fold-skip" id="skipIntro" type="button">skip</button>
-  <div class="fold-line">Every project starts as a flat idea.</div>
-  <div class="fold-line">I fold it, one crease at a time,</div>
-  <div class="fold-line">test that every edge holds,</div>
-  <div class="fold-line">then let it fly.</div>
-  <div class="fold-count" id="foldCount">fold 1 of 4</div>
-</div>
+<div class="cdot" id="cdot" aria-hidden="true"></div>
+<div class="cring" id="cring" aria-hidden="true"></div>
 
 <div class="wrap">
   <header class="top">
@@ -170,15 +156,15 @@
   <div class="hero" id="hero">
     <canvas class="sky" id="sky"></canvas>
     <svg id="plane" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <path d="M60 6 4 30l20 8 6 20 10-14 20 8Z" stroke="#141414" stroke-width="1.5" fill="#f2efe8"/>
-      <path d="M60 6 24 38" stroke="#141414" stroke-width="1.1"/>
+      <path d="M60 6 4 30l20 8 6 20 10-14 20 8Z" stroke="#111110" stroke-width="1.5" fill="#f4f2ec"/>
+      <path d="M60 6 24 38" stroke="#111110" stroke-width="1.1"/>
     </svg>
     <div class="inner">
       <div class="eyebrow r">Newton School of Technology · B.Tech, first year · Bengaluru</div>
       <h1 class="r">Sravan Gupta<br /><em>Samudrala</em></h1>
       <p class="tag r">Student builder. I explore tech, and I fold ideas into things people can use.</p>
       <a class="cta r" href="resume.html">view resume ↗</a>
-      <div class="hint r"><i></i> draw a line on this paper and the plane will fly it</div>
+      <div class="hint r"><i></i> move the cursor through the dots, or draw a line and the plane will fly it</div>
     </div>
   </div>
 </div>
@@ -302,42 +288,6 @@
 </div>
 
 <script>
-(function(){
-  const intro = document.getElementById("intro");
-  const lines = intro.querySelectorAll(".fold-line");
-  const count = document.getElementById("foldCount");
-  const skip = document.getElementById("skipIntro");
-  let i = 0, timer = null, done = false;
-
-  function end(){
-    if(done) return; done = true;
-    clearTimeout(timer);
-    intro.classList.add("hide");
-    document.body.style.overflow = "";
-  }
-  function show(){
-    if(done) return;
-    if(i >= lines.length){ end(); return; }
-    lines.forEach(l => l.classList.remove("on"));
-    lines[i].classList.add("on");
-    count.textContent = "fold " + (i + 1) + " of " + lines.length;
-    const cur = i;
-    i++;
-    timer = setTimeout(() => {
-      if(done) return;
-      if(cur === lines.length - 1){
-        lines[cur].classList.remove("on");
-        setTimeout(show, 350);
-      } else {
-        setTimeout(show, 1250);
-      }
-    }, cur === lines.length - 1 ? 1100 : 1400);
-  }
-  skip.addEventListener("click", end);
-  document.body.style.overflow = "hidden";
-  setTimeout(show, 300);
-})();
-
 const PROJECTS = [
   { name: "SpendWise", tag: "full-stack · 2026", desc: "An expense tracker that remembers what you spent. FastAPI on the back, React on the front, deployed and alive.", link: "https://spendwise-5gea.onrender.com" },
   { name: "Photon", tag: "graphics · 2026", desc: "A raytracer written in plain JavaScript, no libraries. Shadows, reflections and glass on a canvas.", link: "https://sravan793.github.io/photon/" },
@@ -372,34 +322,77 @@ const PROJECTS = [
 })();
 
 (function(){
+  const dot = document.getElementById("cdot");
+  const ring = document.getElementById("cring");
+  if(!window.matchMedia || !window.matchMedia("(pointer:fine)").matches) return;
+  let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
+  window.addEventListener("pointermove", (e) => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = "translate(" + mx + "px," + my + "px)";
+  });
+  document.addEventListener("pointerover", (e) => {
+    if(e.target.closest("a,button,input,textarea")) ring.classList.add("big");
+    else ring.classList.remove("big");
+  });
+  (function loop(){
+    rx += (mx - rx) * 0.16;
+    ry += (my - ry) * 0.16;
+    ring.style.transform = "translate(" + rx + "px," + ry + "px)";
+    requestAnimationFrame(loop);
+  })();
+})();
+
+(function(){
   const hero = document.getElementById("hero");
   const canvas = document.getElementById("sky");
   const plane = document.getElementById("plane");
   const ctx = canvas.getContext("2d");
   let W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1);
   let pts = [], drawing = false, flying = false, flightStart = 0, path = [], pathLen = 0;
+  let pointer = { x: -999, y: -999, active: false };
+  const GAP = 34;
 
   function size(){
     const r = hero.getBoundingClientRect();
     W = r.width; H = r.height;
     canvas.width = W * dpr; canvas.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    draw();
+    render();
   }
-  function draw(alpha){
+
+  function render(alpha){
     ctx.clearRect(0, 0, W, H);
-    if(pts.length < 2) return;
-    ctx.lineWidth = 1;
-    ctx.strokeStyle = "rgba(20,20,20," + (alpha == null ? 0.55 : alpha) + ")";
-    ctx.beginPath();
-    ctx.moveTo(pts[0].x, pts[0].y);
-    for(let i = 1; i < pts.length - 1; i++){
-      const mx = (pts[i].x + pts[i + 1].x) / 2;
-      const my = (pts[i].y + pts[i + 1].y) / 2;
-      ctx.quadraticCurveTo(pts[i].x, pts[i].y, mx, my);
+    for(let y = GAP / 2; y < H; y += GAP){
+      for(let x = GAP / 2; x < W; x += GAP){
+        let rad = 1.1, a = 0.3;
+        if(pointer.active && !drawing && !flying){
+          const d = Math.hypot(x - pointer.x, y - pointer.y);
+          if(d < 130){
+            const f = 1 - d / 130;
+            rad = 1.1 + f * 2.6;
+            a = 0.3 + f * 0.6;
+          }
+        }
+        ctx.beginPath();
+        ctx.fillStyle = "rgba(17,17,16," + a + ")";
+        ctx.arc(x, y, rad, 0, Math.PI * 2);
+        ctx.fill();
+      }
     }
-    ctx.stroke();
+    if(pts.length >= 2){
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = "rgba(17,17,16," + (alpha == null ? 0.6 : alpha) + ")";
+      ctx.beginPath();
+      ctx.moveTo(pts[0].x, pts[0].y);
+      for(let i = 1; i < pts.length - 1; i++){
+        const mx = (pts[i].x + pts[i + 1].x) / 2;
+        const my = (pts[i].y + pts[i + 1].y) / 2;
+        ctx.quadraticCurveTo(pts[i].x, pts[i].y, mx, my);
+      }
+      ctx.stroke();
+    }
   }
+
   function prepPath(){
     path = pts.slice();
     pathLen = 0;
@@ -426,16 +419,22 @@ const PROJECTS = [
     const r = hero.getBoundingClientRect();
     return { x: e.clientX - r.left, y: e.clientY - r.top };
   }
+
+  hero.addEventListener("pointermove", (e) => {
+    const p = pos(e);
+    pointer.x = p.x; pointer.y = p.y; pointer.active = true;
+    if(drawing){
+      const last = pts[pts.length - 1];
+      if(Math.hypot(p.x - last.x, p.y - last.y) > 3){ pts.push(p); render(); return; }
+    }
+    if(!flying) render();
+  });
+  hero.addEventListener("pointerleave", () => { pointer.active = false; if(!flying) render(); });
+
   hero.addEventListener("pointerdown", (e) => {
     if(e.target.closest("a,button")) return;
     if(flying) return;
-    drawing = true; pts = [pos(e)]; draw();
-  });
-  window.addEventListener("pointermove", (e) => {
-    if(!drawing) return;
-    const p = pos(e);
-    const last = pts[pts.length - 1];
-    if(Math.hypot(p.x - last.x, p.y - last.y) > 3){ pts.push(p); draw(); }
+    drawing = true; pts = [pos(e)]; render();
   });
   window.addEventListener("pointerup", () => {
     if(!drawing) return;
@@ -445,21 +444,23 @@ const PROJECTS = [
       flying = true;
       flightStart = performance.now();
       requestAnimationFrame(step);
-    } else { pts = []; draw(); }
+    } else { pts = []; render(); }
   });
+
   function step(now){
     const speed = 0.55;
     const s = Math.min(pathLen, (now - flightStart) * speed);
     const p = pointAt(s);
     plane.style.transform = "translate(" + (p.x - 22) + "px," + (p.y - 22) + "px) rotate(" + p.a + "deg)";
-    draw(Math.max(0.15, 0.55 - (s / Math.max(1, pathLen)) * 0.35));
+    render(Math.max(0.15, 0.6 - (s / Math.max(1, pathLen)) * 0.4));
     if(s < pathLen){
       requestAnimationFrame(step);
     } else {
       flying = false;
-      pts = []; draw();
+      pts = []; render();
     }
   }
+
   window.addEventListener("resize", size);
   size();
 })();
