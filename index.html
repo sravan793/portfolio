@@ -158,7 +158,7 @@
       <div class="stat"><b data-n="6" data-pad="2">06</b><span>projects shipped</span></div>
       <div class="stat"><b data-n="3" data-pad="2">03</b><span>quant alphas active</span></div>
       <div class="stat"><b data-n="49">49</b><span>tests passing</span></div>
-      <div class="stat"><b data-n="5" data-pad="2">05</b><span>tools used</span></div>
+      <div class="stat"><b data-n="4" data-pad="2">04</b><span>tools used</span></div>
     </div>
   </section>
 
@@ -183,7 +183,7 @@
   <section id="skills">
     <div class="shead">
       <h2>What I build with</h2>
-      <span class="mono">05 tools</span>
+      <span class="mono">04 tools</span>
     </div>
     <div class="skills" id="skillGrid"></div>
   </section>
@@ -265,7 +265,6 @@ const PROJECTS = [
 (function(){
   const SK = [
     ["Python", "back-end, scripts, data"],
-    ["JavaScript", "interactive pages"],
     ["HTML", "structure"],
     ["CSS", "styling, layout"],
     ["GitHub", "version control, actions"]
@@ -274,7 +273,7 @@ const PROJECTS = [
 })();
 
 (function(){
-  const words = ["PYTHON", "JAVASCRIPT", "HTML", "CSS", "GITHUB"];
+  const words = ["PYTHON", "HTML", "CSS", "GITHUB"];
   const row = (outline) => words.map((w, i) => `<span>${(outline && i % 2 === 0) ? `<i>${w}</i>` : w} ✦ </span>`).join("");
   document.getElementById("mq").innerHTML = row(false) + row(false);
 })();
