@@ -4,85 +4,39 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Résumé · Sravan Gupta Samudrala</title>
-<meta name="description" content="Résumé of Sravan Gupta Samudrala, first-year B.Tech Computer Science student at Newton School of Technology, Bengaluru." />
+<meta name="description" content="Résumé of Sravan Gupta Samudrala, B.Tech Computer Science student at Newton School of Technology, Bengaluru." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
-  :root{
-    --paper:#efeae0;
-    --sheet:#f8f5ef;
-    --ink:#131211;
-    --soft:#57524a;
-    --faint:#8d877c;
-    --line:rgba(19,18,17,.14);
-    --accent:#1f4e3d;
-  }
+  :root{ --ink:#111; --soft:#444; --line:#cfcbc2; --paper:#fff; --bg:#eceae4; }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{background:var(--paper)}
-  body{background:var(--paper);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:28px 16px 60px;line-height:1.5}
-  .toolbar{max-width:900px;margin:0 auto 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-  .toolbar a{text-decoration:none;color:var(--soft)}
-  .toolbar a:hover{color:var(--ink)}
-  .toolbar button{background:var(--ink);color:var(--sheet);border:none;padding:10px 18px;font:inherit;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:opacity .2s}
-  .toolbar button:hover{opacity:.8}
-  .sheet{max-width:900px;margin:0 auto;background:var(--sheet);box-shadow:0 1px 0 rgba(19,18,17,.08),0 40px 80px -50px rgba(19,18,17,.55);position:relative;overflow:hidden}
-  .sheet::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.32;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
-  .sheet > *{position:relative;z-index:1}
-  .band{background:var(--ink);color:var(--sheet);padding:clamp(26px,4.4vw,42px) clamp(24px,5vw,52px) clamp(24px,4vw,38px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-  .band .who{min-width:0}
-  .band .eyebrow{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:#b9b3a6;margin-bottom:14px}
-  .band h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(2.3rem,6vw,4.3rem);line-height:.95;letter-spacing:-.01em}
-  .band h1 em{font-style:italic;color:#d8cfbc}
-  .band .role{margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#cfc8ba}
-  .band .contact{font-family:'JetBrains Mono',monospace;font-size:.66rem;line-height:2;text-align:right;color:#d8d2c5}
-  .band .contact a{color:#d8d2c5;text-decoration:none;border-bottom:1px solid rgba(248,245,239,.25);padding-bottom:1px}
-  .band .contact a:hover{color:#fff;border-color:#fff}
-  @media(max-width:640px){.band .contact{text-align:left}}
-  .body{padding:clamp(22px,4vw,40px) clamp(24px,5vw,52px) clamp(20px,3.4vw,34px);display:grid;grid-template-columns:1.55fr .9fr;gap:clamp(22px,3.6vw,42px)}
-  @media(max-width:760px){.body{grid-template-columns:1fr}}
-  .lead{font-family:'Instrument Serif',serif;font-size:clamp(1.08rem,1.9vw,1.32rem);line-height:1.45;color:var(--ink);margin-bottom:6px}
-  .lead b{font-weight:400;font-style:italic}
-  .shead{display:flex;align-items:center;gap:10px;margin:26px 0 14px}
-  .shead:first-child{margin-top:0}
-  .shead h2{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase}
-  .shead .rule{flex:1;height:1px;background:var(--line)}
-  .shead .idx{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--faint)}
-  .p{padding:13px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline}
-  .p:last-child{border-bottom:none;padding-bottom:0}
-  .p h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:1.28rem;line-height:1.15}
-  .p .stack{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);text-align:right;white-space:nowrap}
-  .p p{grid-column:1 / -1;font-size:.86rem;color:var(--soft);line-height:1.55}
-  .p .links{grid-column:1 / -1;display:flex;gap:14px;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.04em}
-  .p .links a{color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
-  .p .links a:hover{color:var(--ink);border-color:var(--ink)}
-  @media(max-width:560px){.p{grid-template-columns:1fr}.p .stack{text-align:left;white-space:normal}}
-  .card{border:1px solid var(--line);padding:16px 16px 15px;background:rgba(255,255,255,.35);margin-bottom:16px}
-  .card h4{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px;color:var(--ink)}
-  .card p{font-size:.82rem;color:var(--soft);line-height:1.55}
-  .card p b{color:var(--ink);font-weight:600}
-  .card .row{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--soft);padding:6px 0;border-bottom:1px dashed var(--line)}
-  .card .row:last-child{border-bottom:none;padding-bottom:0}
-  .card .row b{color:var(--ink);font-weight:500;text-align:right}
-  ul.skills{list-style:none;display:grid;gap:8px;font-size:.82rem;color:var(--soft)}
-  ul.skills li{display:grid;grid-template-columns:1fr;gap:1px}
-  ul.skills li b{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:500}
-  ul.facts{list-style:none;display:grid;gap:9px;font-size:.82rem;color:var(--soft);line-height:1.5}
-  ul.facts li{padding-left:14px;position:relative}
-  ul.facts li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;background:var(--ink);border-radius:50%}
-  ul.facts li b{color:var(--ink);font-weight:600}
-  .strip{display:flex;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
-  .strip div{flex:1;padding:14px 10px;text-align:center;border-right:1px solid var(--line)}
-  .strip div:last-child{border-right:none}
-  .strip b{display:block;font-family:'Instrument Serif',serif;font-size:1.6rem;font-weight:400;line-height:1}
-  .strip span{font-family:'JetBrains Mono',monospace;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-  .foot{padding:14px clamp(24px,5vw,52px) 18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+  html,body{background:var(--bg);color:var(--ink);font-family:'Inter',Arial,sans-serif}
+  .toolbar{max-width:820px;margin:0 auto;padding:16px 16px 0;display:flex;justify-content:space-between;align-items:center;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
+  .toolbar a{color:var(--soft);text-decoration:none}
+  .toolbar button{background:var(--ink);color:#fff;border:none;padding:9px 16px;font:inherit;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+  .page{max-width:820px;margin:16px auto 40px;background:var(--paper);padding:46px 52px;box-shadow:0 20px 50px -35px rgba(0,0,0,.45)}
+  h1{font-size:1.6rem;font-weight:700;letter-spacing:-.01em}
+  .contact{font-size:.82rem;color:var(--soft);margin-top:6px;line-height:1.6}
+  .contact a{color:var(--soft);text-decoration:none}
+  h2{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:26px 0 10px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+  .row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+  .row b{font-size:.95rem;font-weight:600}
+  .row .meta{font-size:.78rem;color:var(--soft);font-family:'JetBrains Mono',monospace}
+  .item{margin-bottom:14px}
+  .links{font-size:.78rem;color:var(--soft);margin-top:2px}
+  .links a{color:var(--soft);text-decoration:underline}
+  ul{list-style:none;margin-top:5px}
+  li{font-size:.86rem;line-height:1.55;color:var(--soft);padding-left:14px;position:relative}
+  li::before{content:"▪";position:absolute;left:0;color:var(--ink)}
+  .skills p{font-size:.86rem;line-height:1.7}
+  .skills b{font-weight:600;color:var(--ink)}
+  @media (max-width:600px){ .page{padding:28px 22px} }
   @media print{
-    @page{size:A4;margin:10mm}
+    @page{size:A4;margin:14mm}
     html,body{background:#fff}
-    body{padding:0}
     .toolbar{display:none}
-    .sheet{box-shadow:none;max-width:none}
+    .page{box-shadow:none;margin:0;padding:0;max-width:none}
   }
 </style>
 </head>
@@ -93,100 +47,66 @@
   <button id="printBtn" type="button">save as pdf</button>
 </div>
 
-<main class="sheet">
-  <header class="band">
-    <div class="who">
-      <div class="eyebrow">Résumé · 2026</div>
-      <h1>Sravan Gupta <em>Samudrala</em></h1>
-      <div class="role">B.Tech Computer Science · First Year · Bengaluru</div>
-    </div>
-    <div class="contact">
-      <a href="mailto:sdvngupta9@gmail.com">sdvngupta9@gmail.com</a><br />
-      <a href="https://github.com/sravan793" target="_blank" rel="noopener">github.com/sravan793</a><br />
-      <a href="https://sravan793.github.io/portfolio/" target="_blank" rel="noopener">sravan793.github.io/portfolio</a>
-    </div>
-  </header>
-
-  <div class="body">
-    <div class="main">
-      <p class="lead">First-year Computer Science student at <b>Newton School of Technology</b> who learns by building. I explore tech by shipping complete projects, from Python to a raytracer in the browser.</p>
-
-      <div class="shead"><span class="idx">01</span><h2>Projects</h2><span class="rule"></span></div>
-      <div class="p">
-        <h3>SpendWise</h3><span class="stack">FastAPI · Postgres · React</span>
-        <p>Full-stack expense tracker: log spending, set budgets, see what's left. Live on Render.</p>
-        <div class="links"><a href="https://spendwise-5gea.onrender.com" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/sravan793/spendwise" target="_blank" rel="noopener">code ↗</a></div>
-      </div>
-      <div class="p">
-        <h3>Photon</h3><span class="stack">JavaScript · Canvas</span>
-        <p>A raytracer written from scratch in plain JavaScript, no libraries. Renders shadows, reflections and glass in the browser.</p>
-        <div class="links"><a href="https://sravan793.github.io/photon/" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/sravan793/photon" target="_blank" rel="noopener">code ↗</a></div>
-      </div>
-      <div class="p">
-        <h3>Ping</h3><span class="stack">React · Supabase</span>
-        <p>Real-time chat with rooms, presence and message history, backed by Supabase auth and row-level security.</p>
-        <div class="links"><a href="https://sravan793.github.io/ping/" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/sravan793/ping" target="_blank" rel="noopener">code ↗</a></div>
-      </div>
-      <div class="p">
-        <h3>GitCard</h3><span class="stack">HTML · CSS · GitHub API</span>
-        <p>Type any GitHub username and get a shareable profile card with top languages, stars and followers.</p>
-        <div class="links"><a href="https://sravan793.github.io/gitcard/" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/sravan793/gitcard" target="_blank" rel="noopener">code ↗</a></div>
-      </div>
-      <div class="p">
-        <h3>TextDiff</h3><span class="stack">JavaScript</span>
-        <p>Line-by-line text comparison with a hand-written diff engine and 49 passing tests.</p>
-        <div class="links"><a href="https://sravan793.github.io/textdiff/" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/sravan793/textdiff" target="_blank" rel="noopener">code ↗</a></div>
-      </div>
-      <div class="p">
-        <h3>BugFinder</h3><span class="stack">Web · AI</span>
-        <p>Turns an ordinary bug report into a developer-ready issue in about a minute.</p>
-        <div class="links"><a href="https://bugfinder.manus.space" target="_blank" rel="noopener">live ↗</a></div>
-      </div>
-
-      <div class="strip">
-        <div><b>6+</b><span>projects shipped</span></div>
-        <div><b>3</b><span>quant alphas active</span></div>
-        <div><b>49</b><span>tests passing</span></div>
-      </div>
-    </div>
-
-    <aside class="side">
-      <div class="card">
-        <h4>Education</h4>
-        <p><b>Newton School of Technology</b><br />Bengaluru, India</p>
-        <div class="row" style="margin-top:10px"><span>Degree</span><b>B.Tech · Computer Science</b></div>
-        <div class="row"><span>Year</span><b>First year</b></div>
-        <div class="row"><span>Since</span><b>2026</b></div>
-        <div class="row"><span>University</span><b>S-VYASA</b></div>
-      </div>
-
-      <div class="card">
-        <h4>Skills</h4>
-        <ul class="skills">
-          <li><b>Languages</b>Python, JavaScript, HTML, CSS</li>
-          <li><b>Tools</b>GitHub</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h4>Achievements</h4>
-        <ul class="facts">
-          <li><b>WorldQuant BRAIN</b> — three submitted alphas active, best in-sample Sharpe 2.14</li>
-          <li><b>GitHub</b> — Pull Shark, YOLO and Quickdraw badges unlocked</li>
-          <li><b>NST coursework</b> — one reviewed PR per round on the 100 Web Projects repo</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h4>Interests</h4>
-        <p>Web development, computer graphics, quant research, AI tools. Off screen: music and movies.</p>
-      </div>
-    </aside>
+<main class="page">
+  <h1>Sravan Gupta Samudrala</h1>
+  <div class="contact">
+    Bengaluru, Karnataka &nbsp;|&nbsp; <a href="mailto:sdvngupta9@gmail.com">sdvngupta9@gmail.com</a><br />
+    <a href="https://github.com/sravan793" target="_blank" rel="noopener">github.com/sravan793</a> &nbsp;|&nbsp;
+    <a href="https://sravan793.github.io/portfolio/" target="_blank" rel="noopener">sravan793.github.io/portfolio</a>
   </div>
 
-  <div class="foot">
-    <span>Sravan Gupta Samudrala</span>
-    <span>Bengaluru, India · 2026</span>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="row"><b>Newton School of Technology, in collaboration with S-VYASA University</b><span class="meta">Bengaluru, India</span></div>
+    <div class="row"><span>B.Tech in Computer Science</span><span class="meta">2026 – Present</span></div>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="item">
+    <div class="row"><b>Photon</b><span class="meta">JavaScript, Canvas</span></div>
+    <div class="links"><a href="https://sravan793.github.io/photon/" target="_blank" rel="noopener">Live</a> | <a href="https://github.com/sravan793/photon" target="_blank" rel="noopener">GitHub</a></div>
+    <ul><li>Wrote a raytracer without libraries that renders shadows, reflections and glass</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>TextDiff</b><span class="meta">JavaScript</span></div>
+    <div class="links"><a href="https://sravan793.github.io/textdiff/" target="_blank" rel="noopener">Live</a> | <a href="https://github.com/sravan793/textdiff" target="_blank" rel="noopener">GitHub</a></div>
+    <ul><li>Wrote a line-by-line diff engine with 49 passing tests</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>BugFinder</b><span class="meta">Web, AI</span></div>
+    <div class="links"><a href="https://bugfinder.manus.space" target="_blank" rel="noopener">Live</a></div>
+    <ul><li>Built a web app that uses AI to turn bug reports into developer issues</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>GitCard</b><span class="meta">HTML, CSS, GitHub API</span></div>
+    <div class="links"><a href="https://sravan793.github.io/gitcard/" target="_blank" rel="noopener">Live</a> | <a href="https://github.com/sravan793/gitcard" target="_blank" rel="noopener">GitHub</a></div>
+    <ul><li>Made shareable GitHub profile cards showing languages, stars and followers</li></ul>
+  </div>
+
+  <h2>Open Source &amp; Coursework</h2>
+  <div class="item">
+    <div class="row"><b>100 Days 100 Web Projects</b><span class="meta">JavaScript</span></div>
+    <div class="links"><a href="https://nst-org.github.io/100_days_100_web_project/" target="_blank" rel="noopener">Site</a> | <a href="https://github.com/nst-org/100_days_100_web_project" target="_blank" rel="noopener">GitHub</a></div>
+    <ul>
+      <li>Fixed a script parsing error in the N-Queen project and clarified the history limit in a BMI calculator</li>
+      <li>Documented code, run steps and bugs in write-ups as part of NST coursework, one reviewed pull request per round</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>Open Source Lab</b><span class="meta">Python, Git</span></div>
+    <div class="links"><a href="https://github.com/sravan793/open-source-lab" target="_blank" rel="noopener">GitHub</a></div>
+    <ul><li>Wrote a Python script for Git's hash-based file naming, on a lab covering the fork and pull request workflow</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>Digital Detective</b><span class="meta">Python, Git, Terminal</span></div>
+    <div class="links"><a href="https://github.com/sravan793/digital-detective-8027" target="_blank" rel="noopener">GitHub</a></div>
+    <ul><li>Completed missions on operating systems, number systems, Git and networking, including a Python number converter</li></ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Languages:</b> Python, HTML, CSS</p>
+    <p><b>Tools:</b> Git, GitHub</p>
   </div>
 </main>
 
