@@ -11,6 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<style>
+  a.nowcard{display:block;transition:transform .25s,border-color .25s,background .25s}
+  a.nowcard:hover{transform:translateY(-4px);border-color:var(--ink);background:var(--mint)}
+  a.nowcard b{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.12rem;letter-spacing:-.01em;text-transform:none;color:var(--ink)}
+  a.nowcard p{font-family:'Inter',sans-serif;color:var(--soft);font-weight:400;font-size:.9rem;line-height:1.55;margin-top:8px;letter-spacing:0}
+  a.nowcard .go{display:block;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-top:12px}
+</style>
 </head>
 <body>
 
@@ -105,6 +112,30 @@
       <div class="nowcard"><b>building</b><p>Small web projects, one at a time</p></div>
       <div class="nowcard"><b>learning</b><p>Python, and quant alphas on WorldQuant</p></div>
       <div class="nowcard"><b>off screen</b><p>Music and movies</p></div>
+    </div>
+  </section>
+
+  <section id="repos">
+    <div class="shead">
+      <h2>Coursework repos</h2>
+      <span class="mono">open source · 2026</span>
+    </div>
+    <div class="nowgrid r">
+      <a class="nowcard" href="https://github.com/sravan793/100_days_100_web_project" target="_blank" rel="noopener">
+        <b>100 Days 100 Web Projects</b>
+        <p>Five reviewed pull requests on NST's cohort repo: fixed an N-Queen script bug, cleaned up the BMI history limit, and wrote code walkthroughs.</p>
+        <span class="go">view repo ↗</span>
+      </a>
+      <a class="nowcard" href="https://github.com/sravan793/open-source-lab" target="_blank" rel="noopener">
+        <b>Open Source Lab</b>
+        <p>Git lab submissions: a Python script that rebuilds Git's blob and tree hashing from scratch, plus fork and pull request workflow tasks.</p>
+        <span class="go">view repo ↗</span>
+      </a>
+      <a class="nowcard" href="https://github.com/sravan793/digital-detective-8027" target="_blank" rel="noopener">
+        <b>Digital Detective</b>
+        <p>Missions on operating systems, number systems, Git and networking, including a Python number converter.</p>
+        <span class="go">view repo ↗</span>
+      </a>
     </div>
   </section>
 
