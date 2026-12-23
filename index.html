@@ -276,7 +276,7 @@ const PROJECTS = [
 })();
 
 (function(){
-  const words = ["PYTHON", "JAVASCRIPT", "HTML", "CSS", "REACT", "FASTAPI", "POSTGRESQL", "GITHUB"];
+  const words = ["PYTHON", "JAVASCRIPT", "HTML", "CSS", "GITHUB"];
   const run = (outline) => words.map((w, i) => `<span>${(outline && i % 2 === 0) ? `<i>${w}</i>` : w} ✦ </span>`).join("");
   document.getElementById("mq1").innerHTML = run(false) + run(false);
   document.getElementById("mq2").innerHTML = run(true) + run(true);
@@ -288,9 +288,6 @@ const PROJECTS = [
     ["JavaScript", "interactive pages"],
     ["HTML", "structure"],
     ["CSS", "styling, layout"],
-    ["React", "interfaces"],
-    ["FastAPI", "APIs"],
-    ["PostgreSQL", "databases"],
     ["GitHub", "version control, actions"]
   ];
   document.getElementById("svc").innerHTML = SKILLS.map((s, i) => `
